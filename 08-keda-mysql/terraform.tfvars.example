@@ -1,0 +1,24 @@
+# Copy this file to terraform.tfvars.
+#
+# Required:
+#   sql_password    — strong MySQL administrator password (also exportable via TF_VAR_sql_password).
+#   key_vault_name  — globally unique Key Vault name (3-24 chars, alphanumeric and hyphens).
+#
+# Recommended:
+#   allowed_source_cidrs — restrict MySQL inbound to your own IP. Default empty = Azure services only.
+
+# location                     = "Southeast Asia"
+# resource_group_name          = "ACA-KEDA-RG"
+# aca_env_name                 = "ACA-KEDA-ENV"
+# log_analytics_workspace_name = "ACA-KEDA-LOG"
+
+sql_password   = "set-a-strong-password-here-or-use-TF_VAR_sql_password"
+key_vault_name = "REPLACE-ME-globally-unique-kv"
+
+# allowed_source_cidrs = ["203.0.113.4/32"]
+
+# storage_account_name = "acakedastorage"
+# queue_storage_name   = "aca-queue"
+# sql_server_name      = "azuresqlproserver"
+# sql_userlogin        = "azureadmin"
+# database_name        = "sinhvien_db"
