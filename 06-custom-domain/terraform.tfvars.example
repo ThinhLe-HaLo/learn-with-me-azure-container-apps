@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars.
+#
+# Two-step apply pattern:
+#   1. Leave custom_domain_name empty, run apply, capture outputs.
+#   2. Configure DNS (CNAME + asuid TXT), set custom_domain_name, run apply again.
+
+# location                     = "Southeast Asia"
+# resource_group_name          = "ACA-CustomDomain-RG"
+# aca_env_name                 = "ACA-CustomDomain-ENV"
+# log_analytics_workspace_name = "ACA-CustomDomain-LOG"
+
+# custom_domain_name = "app.example.com"
+
+# BYO TLS cert (PFX file). Leave empty to bind the hostname without HTTPS.
+# certificate_pfx_path = "./certs/app.example.com.pfx"
+# certificate_password = "set-via-TF_VAR_certificate_password-or-here"

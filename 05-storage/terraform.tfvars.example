@@ -1,0 +1,16 @@
+# Copy this file to terraform.tfvars and edit values.
+#
+# `storage_account_name` MUST be globally unique across Azure (3-24 lowercase alphanumeric).
+# Replace the default with a name only you'll use.
+
+# location                     = "Southeast Asia"
+# resource_group_name          = "ACA-STORAGE-RG"
+# aca_env_name                 = "ACA-STORAGE-ENV"
+# log_analytics_workspace_name = "ACA-STORAGE-LOG"
+
+storage_account_name = "REPLACE-ME-globally-unique"
+# container_name     = "uploads"
+
+# Lock down storage to specific public IPs (CIDRs not supported by Azure here, individual IPs only).
+# Default empty = ACA's managed identity is the only path in.
+# storage_allowed_ips = ["203.0.113.4"]

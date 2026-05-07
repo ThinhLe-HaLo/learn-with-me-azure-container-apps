@@ -1,0 +1,37 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+crash.log
+crash.*.log
+
+# Variable files (real secrets) — keep examples
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Lock files: committed for reproducibility — do NOT ignore
+# .terraform.lock.hcl
+
+# Plan artifacts
+*.tfplan
+
+# CLI override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local helper scripts
+.tmp-*.sh

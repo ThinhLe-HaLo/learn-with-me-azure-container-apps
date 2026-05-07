@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and edit values as needed.
+# All variables in this episode have defaults — overrides are optional.
+
+# location                     = "Southeast Asia"
+# resource_group_name          = "ACA-RG"
+# aca_env_name                 = "ACA-ENV"
+# log_analytics_workspace_name = "ACA-LOG"

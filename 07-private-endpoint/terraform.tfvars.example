@@ -1,0 +1,15 @@
+# Copy this file to terraform.tfvars.
+#
+# Required:
+#   vm_admin_password — strong password for the jump-host VM (also exportable via TF_VAR_vm_admin_password).
+#
+# Recommended:
+#   allowed_admin_cidrs — restrict SSH to your own IP. Default empty = no inbound access at all.
+
+# location                     = "Southeast Asia"
+# resource_group_name          = "ACA-PE-RG"
+# aca_env_name                 = "ACA-PE-ENV"
+# log_analytics_workspace_name = "ACA-PE-LOG"
+
+vm_admin_password   = "set-a-strong-password-here-or-use-TF_VAR_vm_admin_password"
+allowed_admin_cidrs = ["203.0.113.4/32"] # replace with `curl -s ifconfig.me`/32
